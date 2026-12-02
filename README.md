@@ -103,5 +103,6 @@ Community created resources for Creative Cloud developers
 
 ## Miscellaneous Tools
 
+- [Should I update?](https://shouldiupdate.app/) - Thomas Zagler's tool for tracking known issues in Creative Cloud app releases on Windows and macOS, with links to public bug reports.
 - [ExtendScript ES3 Polyfills by Jeremy Howard](https://github.com/JeremyLHoward/extendscript-es3-polyfills) - Shims adding Array indexOf/forEach/map/filter/includes and JSON parse/stringify to ExtendScript
 - [Adobe Extension Development Tools](https://github.com/adobe-extension-tools) - Tools for for bundling & packaging CEP extension for Adobe Creative Cloud
