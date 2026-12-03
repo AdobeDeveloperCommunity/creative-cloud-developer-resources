@@ -15,7 +15,6 @@ Community created resources for Creative Cloud developers
   - [Blogs in Japanese](#blogs-in-japanese)
   - [Blog Articles of Note](#blog-articles-of-note)
 - [UXP Plugins](#uxp-plugins)
-- [Adobe Express Add-ons](#adobe-express-add-ons)
 - [ScriptUI](#scriptui)
 - [CEP Extensions](#cep-extensions)
 - [Communities](#communities)
@@ -52,11 +51,6 @@ Community created resources for Creative Cloud developers
 - [UXP Debugger for VS Code](https://marketplace.visualstudio.com/items?itemName=JaroslavBereza.uxpdebugger) - Debug and manage plugins and scripts directly in VS Code - By Jaroslav Bereza
 - [UXP Validator for VS Code](https://marketplace.visualstudio.com/items?itemName=JaroslavBereza.uxpvalidator) - CSS Style Validator for UXP Plugins - By Jaroslav Bereza
 - [Alchemist for BatchPlay in Photoshop UXP](https://github.com/jardicc/alchemist) - Toolkit for Capturing Photoshop BatchPlay commands - By Jaroslav Bereza
-
-## Adobe Express Add-ons
-
-- [Adobe Express Add-on Developer Assistant](https://thisismrali.github.io/addon-developer-assistant/) - Plan, build, and package an add-on to test in Adobe Express
-- [Express Add-on Reviewer](https://thisismrali.github.io/express-addon-review/) - Review the add-on panel, package, and listing before Marketplace submission
 
 ## ScriptUI
 
