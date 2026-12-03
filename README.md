@@ -44,6 +44,8 @@ Community created resources for Creative Cloud developers
 
 ## UXP Plugins
 
+- [UXP Playground](https://thisismrali.github.io/uxp-playground/) - Browser-based editor and preview for UXP panels. Prototype a panel or import a built plugin and compare sizes and themes.
+- [UXP ESLint](https://thisismrali.github.io/uxp-eslint/) - ESLint rules that flag unsupported APIs, HTML, and CSS and check API availability against your manifest’s minimum host version and permissions.
 - [CEP to UXP](https://github.com/ThisIsMrAli/cep-to-uxp) - Converts a CEP extension into a UXP plugin for Photoshop, InDesign, Premiere Pro, and Media Encoder
 - [Bolt UXP](https://hyperbrew.co/resources/bolt-uxp/) - A lightning-fast framework for building Adobe UXP Plugins in React, Svelte, or Vue built on Vite + TypeScript + Sass
 - [UXP Debugger for VS Code](https://marketplace.visualstudio.com/items?itemName=JaroslavBereza.uxpdebugger) - Debug and manage plugins and scripts directly in VS Code - By Jaroslav Bereza
